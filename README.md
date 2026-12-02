@@ -1,7 +1,7 @@
-# STM32 Nucleo-F401RE Öğrenme Yolculuğum
+# STM32 Nucleo-F401RE Öğrenme Projelerim
 
 "Microcontroller Embedded C Programming" kursunu takip ederken yaptığım
-projeler. Tüm projeler HAL kullanmadan, register seviyesinde yazıldı.
+projeler.
 
 | #   | Proje                          | Konu                                     |
 | --- | ------------------------------ | ---------------------------------------- |
